@@ -117,10 +117,10 @@ export const projectsData: Project[] = [
     metrics: [
       { label: "STUDENTS SERVED", value: "8,000+" },
       { label: "DEPARTMENTS", value: "06" },
-      { label: "SEAT ALLOCATIONS", value: "35,000+" },
+      { label: "COURSE REGISTRATION", value: "35,000+" },
       { label: "STUDENT SEARCHES", value: "90,000+" },
       { label: "FACULTY MEMBERS", value: "230+" },
-      { label: "FACULTY DUTIES", value: "1,655" },
+      { label: "FACULTY DUTIES", value: "1,650+" },
       { label: "ROOMS PER DAY", value: "100+" },
       { label: "TIME SAVED", value: "75%" },
     ],
