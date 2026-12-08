@@ -17,7 +17,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Syed Samad - Software Engineer & Product Builder",
+  title: "Syed Samad | Software Engineer - Portfolio",
   description:
     "Portfolio of Syed Samad, Computer Science engineering student and software/product developer building practical digital products and scalable systems.",
   keywords: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Syed Samad" }],
   openGraph: {
-    title: "Syed Samad - Software Engineer & Product Builder",
+    title: "Syed Samad | Software Engineer - Portfolio",
     description:
       "Turning complex problems into practical digital products.",
     type: "website",
