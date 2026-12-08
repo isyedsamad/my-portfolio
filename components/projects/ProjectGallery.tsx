@@ -31,8 +31,12 @@ export function ProjectGallery({ project }: ProjectGalleryProps) {
 
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
-        setActiveIdx(null);
-        setZoom(1);
+        if (window.history.state?.galleryOpen) {
+          window.history.back();
+        } else {
+          setActiveIdx(null);
+          setZoom(1);
+        }
       } else if (event.key === "ArrowRight") {
         setActiveIdx((prev) => (prev === null ? null : (prev + 1) % total));
         setZoom(1);
@@ -44,11 +48,18 @@ export function ProjectGallery({ project }: ProjectGalleryProps) {
       }
     };
 
+    const handlePopState = () => {
+      setActiveIdx(null);
+      setZoom(1);
+    };
+
     document.body.style.overflow = "hidden";
     window.addEventListener("keydown", handleKeyDown);
+    window.addEventListener("popstate", handlePopState);
     return () => {
       document.body.style.overflow = "";
       window.removeEventListener("keydown", handleKeyDown);
+      window.removeEventListener("popstate", handlePopState);
     };
   }, [activeIdx, total]);
 
@@ -59,9 +70,16 @@ export function ProjectGallery({ project }: ProjectGalleryProps) {
   const openModal = (idx: number) => {
     setActiveIdx(idx);
     setZoom(1);
+    if (!window.history.state?.galleryOpen) {
+      window.history.pushState({ galleryOpen: true }, "");
+    }
   };
 
   const closeModal = () => {
+    if (window.history.state?.galleryOpen) {
+      window.history.back();
+      return;
+    }
     setActiveIdx(null);
     setZoom(1);
   };

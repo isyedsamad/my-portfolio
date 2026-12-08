@@ -167,7 +167,7 @@ export function ProjectCaseStudy({ project, nextProject }: ProjectCaseStudyProps
               className="group inline-flex items-center gap-3 font-sans font-bold text-[20px] md:text-[24px] text-ink hover:text-brand transition-colors"
             >
               <span>
-                {padIndex(nextProject.displayOrder)} — {nextProject.name}
+                {padIndex(nextProject.displayOrder)} - {nextProject.name}
               </span>
               <ArrowUpRight className="w-5 h-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>

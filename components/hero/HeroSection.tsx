@@ -50,7 +50,7 @@ export function HeroSection() {
             className="mt-2 sm:mt-6 text-[16px] md:text-[18px] leading-[1.6] text-ink-secondary max-w-3xl"
           >
             From running live university exams for 8,000+ students to shipping
-            Android apps with 30K+ downloads—I build fast, practical software
+            Android apps with 30K+ downloads - I build fast, practical software
             for messy real-world workflows.
           </motion.p>
 

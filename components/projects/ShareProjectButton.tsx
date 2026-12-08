@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Share2, Check } from "lucide-react";
+import { siteConfig } from "@/data/site";
 
 interface ShareProjectButtonProps {
   projectName: string;
@@ -20,8 +21,8 @@ export function ShareProjectButton({
     if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
       try {
         await navigator.share({
-          title: `${projectName} — Syed Samad`,
-          text: description,
+          title: `${projectName} - Built by ${siteConfig.name}`,
+          text: `Check out ${projectName} by ${siteConfig.name}: ${description}`,
           url,
         });
         return;
@@ -53,7 +54,7 @@ export function ShareProjectButton({
       ) : (
         <>
           <Share2 className="w-3.5 h-3.5 text-ink-secondary" />
-          <span>SHARE PROJECT</span>
+          <span>SHARE THIS BUILD</span>
         </>
       )}
     </button>
