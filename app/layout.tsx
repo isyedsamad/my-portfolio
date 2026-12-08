@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Manrope, IBM_Plex_Mono } from "next/font/google";
+import { siteConfig } from "@/data/site";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -17,24 +18,49 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.siteUrl),
+  alternates: {
+    canonical: "/",
+  },
   title: "Syed Samad | Software Engineer - Portfolio",
   description:
-    "Portfolio of Syed Samad, Computer Science engineering student and software/product developer building practical digital products and scalable systems.",
+    "Portfolio of Syed Samad Yaqoob, Computer Science undergraduate at Manipal University Jaipur and full-stack & Android developer behind Manipal Exam Portal, Appitor, Vidify, and Sanket.",
   keywords: [
     "Syed Samad",
+    "Syed Samad Yaqoob",
+    "MUJ Samad",
+    "MUJ Syed Samad",
+    "Manipal Syed Samad",
+    "Manipal Exam Portal",
+    "Exam Portal MUJ",
+    "MUJ Exam Portal",
+    "MUJ Exams CSE",
+    "Appitor",
+    "Appitor School ERP",
+    "Vidify",
+    "Vidify Video Player",
+    "Sanket",
+    "Sanket Offline SOS",
     "Software Engineer",
     "Product Builder",
     "Full-Stack Developer",
+    "Android Developer",
     "Manipal University Jaipur",
     "Next.js",
     "TypeScript",
-    "Android",
+    "Kotlin",
   ],
-  authors: [{ name: "Syed Samad" }],
+  authors: [{ name: "Syed Samad Yaqoob" }],
+  robots: {
+    index: true,
+    follow: true,
+  },
   openGraph: {
     title: "Syed Samad | Software Engineer - Portfolio",
     description:
-      "Turning complex problems into practical digital products.",
+      "Portfolio of Syed Samad Yaqoob - full-stack web platforms and Android applications.",
+    url: "/",
+    siteName: "Syed Samad",
     type: "website",
   },
 };

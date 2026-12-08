@@ -1,4 +1,5 @@
 export const siteConfig = {
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://syedsamad.vercel.app",
   name: "Syed Samad",
   fullName: "Syed Samad Yaqoob",
   monogram: "SS",
