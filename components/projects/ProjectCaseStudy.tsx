@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowUpRight, Check } from "lucide-react";
 import type { Project } from "@/data/projects";
 import { padIndex } from "@/lib/utils";
 import { ProjectGallery } from "./ProjectGallery";
+import { ShareProjectButton } from "./ShareProjectButton";
 
 interface ProjectCaseStudyProps {
   project: Project;
@@ -70,22 +71,24 @@ export function ProjectCaseStudy({ project, nextProject }: ProjectCaseStudyProps
           ))}
         </div>
 
-        {project.externalLinks.length > 0 && (
-          <div className="mt-7 flex flex-wrap gap-3">
-            {project.externalLinks.map((link) => (
-              <a
-                key={link.label}
-                href={link.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 bg-cta text-cta-ink hover:bg-cta-hover font-mono text-[11px] font-semibold tracking-[0.12em] uppercase transition-colors"
-              >
-                <span>{link.label}</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
-              </a>
-            ))}
-          </div>
-        )}
+        <div className="mt-7 flex flex-wrap gap-3">
+          {project.externalLinks.map((link) => (
+            <a
+              key={link.label}
+              href={link.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 bg-cta text-cta-ink hover:bg-cta-hover font-mono text-[11px] font-semibold tracking-[0.12em] uppercase transition-colors"
+            >
+              <span>{link.label}</span>
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </a>
+          ))}
+          <ShareProjectButton
+            projectName={project.name}
+            description={project.description}
+          />
+        </div>
 
         {project.metrics.length > 0 && (
           <section className="mt-12 border border-line bg-surface">

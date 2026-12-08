@@ -73,7 +73,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="md:col-span-4 p-8">
+        <div className="hidden md:block md:col-span-4 p-8">
           <h3 className="font-mono text-[10px] tracking-[0.14em] uppercase text-ink-muted mb-4">
             SELECTED PROJECTS
           </h3>
