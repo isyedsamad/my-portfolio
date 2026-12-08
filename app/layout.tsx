@@ -55,6 +55,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: "GAvTcHLhy4_zGwAVAQZlvrRXfCzlc3vnaAzr3vWpkKA",
+  },
   openGraph: {
     title: "Syed Samad | Software Engineer - Portfolio",
     description:
