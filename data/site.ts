@@ -1,0 +1,35 @@
+export const siteConfig = {
+  name: "Syed Samad",
+  fullName: "Syed Samad Yaqoob",
+  monogram: "SS",
+  role: "Software Engineer & Product Builder",
+  email: "syedsamad.yaqoob@gmail.com",
+  phone: "+91 7004707500",
+  github: "https://github.com/isyedsamad",
+  linkedin: "https://www.linkedin.com/in/isyedsamad/",
+  resume: "https://drive.google.com/file/d/1dVFsSnPbdeCq2wrcO-mr2hrkS4ZSICxY/view",
+  education: {
+    degree: "B.Tech in Computer Science and Engineering",
+    institution: "Manipal University Jaipur",
+    location: "Jaipur, Rajasthan, India",
+    batch: "2024 - 2028 (Batch 2028)",
+    cgpa: "9.45 / 10",
+    achievements:
+      "Student Excellence Award · Dean's List (1st, 2nd, 3rd & 4th Semester)",
+  },
+  navItems: [
+    { id: "home", label: "HOME", href: "/#home" },
+    { id: "work", label: "WORK", href: "/#work" },
+    { id: "about", label: "ABOUT", href: "/#about" },
+    { id: "experience", label: "EXPERIENCE", href: "/#experience" },
+    { id: "contact", label: "CONTACT", href: "/#contact" },
+  ],
+  sectionRail: [
+    { id: "home", label: "INTRODUCTION" },
+    { id: "work", label: "SELECTED WORK" },
+    { id: "principles", label: "PRINCIPLES" },
+    { id: "about", label: "ABOUT" },
+    { id: "experience", label: "EXPERIENCE" },
+    { id: "contact", label: "CONTACT" },
+  ],
+} as const;
